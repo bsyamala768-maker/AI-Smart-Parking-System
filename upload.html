@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Video</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+        /* Loading Popup */
+        #loadingPopup{
+            display:none;
+            position:fixed;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.6);
+            justify-content:center;
+            align-items:center;
+            z-index:9999;
+        }
+
+        .popup-content{
+            background:white;
+            padding:30px;
+            border-radius:12px;
+            text-align:center;
+            box-shadow:0 0 15px rgba(0,0,0,0.3);
+        }
+
+        .loader{
+            width:60px;
+            height:60px;
+            border:6px solid #ddd;
+            border-top:6px solid #007bff;
+            border-radius:50%;
+            animation:spin 1s linear infinite;
+            margin:0 auto 20px;
+        }
+
+        @keyframes spin{
+            100%{
+                transform:rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body class="road-page">
+
+<form method="POST"
+      enctype="multipart/form-data"
+      class="box"
+      id="uploadForm">
+
+    <h2>Upload Parking Video</h2>
+
+    <input type="file"
+           name="video"
+           accept=".mp4,.avi,.mov"
+           required>
+
+    <br><br>
+
+    <button type="submit">
+        Upload Video
+    </button>
+
+</form>
+
+<!-- Loading Popup -->
+<div id="loadingPopup">
+    <div class="popup-content">
+        <div class="loader"></div>
+        <h2>Uploading Video...</h2>
+        <p>Please wait while the video is being processed.</p>
+    </div>
+</div>
+
+<script>
+document.getElementById("uploadForm").addEventListener("submit", function(){
+    document.getElementById("loadingPopup").style.display="flex";
+});
+</script>
+
+</body>
+</html>

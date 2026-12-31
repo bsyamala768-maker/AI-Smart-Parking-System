@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Result</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="road-page">
+
+<div class="box">
+
+<h1>Parking Detection Result</h1>
+
+<h2>Total Slots : {{ total }}</h2>
+
+<h2>Occupied Slots : {{ occupied }}</h2>
+
+<h2>Available Slots : {{ available }}</h2>
+<a href="/upload">
+    <button>Upload Another Video</button>
+</a>
+<br><br>
+<a href="/detection">
+<button>Back</button>
+</a>
+
+</div>
+<script>
+window.onload = function(){
+    alert("✅ Video processed successfully!");
+};
+</script>
+</body>
+</html>

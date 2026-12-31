@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About - Smart Parking Detection System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background-image:url("{{ url_for('static', filename='parking.jpg') }}");
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;
+            background-attachment:fixed;
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:30px;
+        }
+
+        .overlay{
+            width:100%;
+            min-height:100vh;
+            background:rgba(0,0,0,0.45);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:30px;
+        }
+
+        .about-container{
+            width:90%;
+            max-width:900px;
+            background:rgba(255,255,255,0.93);
+            border-radius:20px;
+            padding:40px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.4);
+        }
+
+        h1{
+            text-align:center;
+            color:#0d6efd;
+            margin-bottom:20px;
+        }
+
+        h2{
+            color:#222;
+            margin-top:25px;
+            margin-bottom:10px;
+            border-left:5px solid #0d6efd;
+            padding-left:10px;
+        }
+
+        p{
+            color:#444;
+            line-height:1.8;
+            text-align:justify;
+            font-size:17px;
+        }
+
+        ul{
+            margin-left:25px;
+            line-height:2;
+            color:#333;
+            font-size:16px;
+        }
+
+        .btn{
+            display:block;
+            width:200px;
+            margin:35px auto 0;
+            padding:14px;
+            background:#0d6efd;
+            color:white;
+            border:none;
+            border-radius:10px;
+            font-size:17px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#084298;
+            transform:scale(1.05);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="about-container">
+
+<h1>🚗 Smart Parking Detection System</h1>
+
+<p>
+The Smart Parking Detection System is an Artificial Intelligence based web application
+developed to detect vehicles from parking videos and estimate the number of occupied
+and available parking spaces. The system uses the YOLOv8 deep learning model to
+identify vehicles with high accuracy, making parking management faster and more efficient.
+</p>
+
+<h2>Project Objective</h2>
+
+<p>
+To automate parking space monitoring using Artificial Intelligence, reduce manual effort,
+improve parking utilization, and provide users with quick information about parking availability.
+</p>
+
+<h2>Key Features</h2>
+
+<ul>
+<li>Upload parking surveillance videos</li>
+<li>AI-powered vehicle detection using YOLOv8</li>
+<li>Detect Cars, Buses and Trucks</li>
+<li>Display Occupied Parking Slots</li>
+<li>Display Available Parking Slots</li>
+<li>Simple and User-Friendly Interface</li>
+<li>Fast Video Processing</li>
+</ul>
+
+<h2>Technologies Used</h2>
+
+<ul>
+<li>Python</li>
+<li>Flask Framework</li>
+<li>YOLOv8</li>
+<li>OpenCV</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+
+<h2>Benefits</h2>
+
+<ul>
+<li>Reduces parking search time</li>
+<li>Improves parking management efficiency</li>
+<li>Supports smart city applications</li>
+<li>Accurate vehicle detection</li>
+<li>Easy to use and lightweight</li>
+</ul>
+
+<a href="{{ url_for('home') }}">
+<button class="btn">🏠 Back to Home</button>
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
